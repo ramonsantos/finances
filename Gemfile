@@ -9,7 +9,7 @@ gem 'rails', '8.1.4.1'
 
 # Web Server
 gem 'foreman', '0.90.0'
-gem 'puma',    '8.1.2'
+gem 'puma',    '8.1.3'
 
 # Database
 gem 'solid_cable', '4.1.0'
@@ -25,7 +25,7 @@ gem 'tailwindcss-rails', '4.7.0'
 gem 'turbo-rails',       '2.0.23'
 
 # Pagination
-gem 'pagy', '43.8.5'
+gem 'pagy', '43.8.8'
 
 # Stdlib extracted gems (Ruby 3.4+)
 gem 'csv', '3.3.7'
@@ -39,7 +39,7 @@ gem 'tzinfo-data', '1.2026.6', platforms: [:windows, :jruby]
 gem 'bootsnap', '1.26.2', require: false
 
 # Active Storage variants
-gem 'image_processing', '2.2.1'
+gem 'image_processing', '2.2.2'
 
 # Deployment
 gem 'kamal',    '2.12.0', require: false
@@ -56,7 +56,7 @@ end
 group :development do
   gem 'brakeman',              '8.1.1',  require: false
   gem 'bundler-audit',         '0.9.3',  require: false
-  gem 'database_consistency',  '3.1.2', require: false
+  gem 'database_consistency',  '3.1.3', require: false
   gem 'erb_lint',              '0.9.0',  require: false
   gem 'rack-mini-profiler',    '5.0.0',  require: false
   gem 'reek',                  '6.6.0',  require: false
