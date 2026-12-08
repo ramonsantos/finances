@@ -39,7 +39,7 @@ gem 'tzinfo-data', '1.2026.6', platforms: [:windows, :jruby]
 gem 'bootsnap', '1.26.2', require: false
 
 # Active Storage variants
-gem 'image_processing', '2.2.1'
+gem 'image_processing', '2.3.0'
 
 # Deployment
 gem 'kamal',    '2.12.0', require: false
@@ -60,13 +60,13 @@ group :development do
   gem 'erb_lint',              '0.9.0',  require: false
   gem 'rack-mini-profiler',    '5.0.0',  require: false
   gem 'reek',                  '6.6.0',  require: false
-  gem 'rubocop',               '1.92.3', require: false
+  gem 'rubocop',               '1.93.0', require: false
   gem 'rubocop-capybara',      '3.1.0',  require: false
   gem 'rubocop-factory_bot',   '2.28.0', require: false
   gem 'rubocop-performance',   '1.27.0', require: false
   gem 'rubocop-rails',         '2.38.0', require: false
   gem 'rubocop-rake',          '0.7.1',  require: false
-  gem 'rubocop-rspec',         '3.10.2', require: false
+  gem 'rubocop-rspec',         '3.11.0', require: false
   gem 'rubocop-rspec_rails',   '2.33.0', require: false
   gem 'rubocop-thread_safety', '0.8.0',  require: false
   gem 'ruby-lsp-brakeman',               require: false
