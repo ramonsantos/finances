@@ -25,7 +25,7 @@ gem 'tailwindcss-rails', '4.7.0'
 gem 'turbo-rails',       '2.0.23'
 
 # Pagination
-gem 'pagy', '43.8.5'
+gem 'pagy', '43.8.10'
 
 # Stdlib extracted gems (Ruby 3.4+)
 gem 'csv', '3.3.7'
@@ -43,22 +43,22 @@ gem 'image_processing', '2.2.1'
 
 # Deployment
 gem 'kamal',    '2.12.0', require: false
-gem 'thruster', '0.1.28', require: false
+gem 'thruster', '0.1.29', require: false
 
 group :development, :test do
   gem 'debug',             '1.11.1', platforms: [:mri, :windows], require: 'debug/prelude'
   gem 'factory_bot_rails', '6.5.1'
   gem 'pry-byebug',        '3.12.0'
   gem 'pry-rails',         '0.3.11'
-  gem 'timecop',           '0.9.11'
+  gem 'timecop',           '0.9.12'
 end
 
 group :development do
   gem 'brakeman',              '8.1.1',  require: false
   gem 'bundler-audit',         '0.9.3',  require: false
-  gem 'database_consistency',  '3.1.2', require: false
+  gem 'database_consistency',  '3.1.4', require: false
   gem 'erb_lint',              '0.9.0',  require: false
-  gem 'rack-mini-profiler',    '5.0.0',  require: false
+  gem 'rack-mini-profiler',    '5.0.2',  require: false
   gem 'reek',                  '6.6.0',  require: false
   gem 'rubocop',               '1.92.3', require: false
   gem 'rubocop-capybara',      '3.1.0',  require: false
