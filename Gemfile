@@ -21,7 +21,7 @@ gem 'sqlite3',     '2.10.2'
 gem 'importmap-rails',   '2.2.3'
 gem 'propshaft',         '1.3.2'
 gem 'stimulus-rails',    '1.3.4'
-gem 'tailwindcss-rails', '4.7.0'
+gem 'tailwindcss-rails', '4.7.1'
 gem 'turbo-rails',       '2.0.23'
 
 # Pagination
@@ -43,20 +43,20 @@ gem 'image_processing', '2.2.1'
 
 # Deployment
 gem 'kamal',    '2.12.0', require: false
-gem 'thruster', '0.1.28', require: false
+gem 'thruster', '0.1.30', require: false
 
 group :development, :test do
   gem 'debug',             '1.11.1', platforms: [:mri, :windows], require: 'debug/prelude'
   gem 'factory_bot_rails', '6.5.1'
   gem 'pry-byebug',        '3.12.0'
   gem 'pry-rails',         '0.3.11'
-  gem 'timecop',           '0.9.11'
+  gem 'timecop',           '0.9.12'
 end
 
 group :development do
   gem 'brakeman',              '8.1.1',  require: false
   gem 'bundler-audit',         '0.9.3',  require: false
-  gem 'database_consistency',  '3.1.2', require: false
+  gem 'database_consistency',  '3.1.4', require: false
   gem 'erb_lint',              '0.9.0',  require: false
   gem 'rack-mini-profiler',    '5.0.0',  require: false
   gem 'reek',                  '6.6.0',  require: false
@@ -80,7 +80,7 @@ end
 group :test do
   gem 'capybara',                       '3.40.0'
   gem 'rails-controller-testing',       '1.0.5'
-  gem 'rspec-rails',                    '8.1.0'
+  gem 'rspec-rails',                    '8.1.2'
   gem 'shoulda-matchers',               '8.0.1'
   gem 'simplecov',                      '1.3.2', require: false
 end
